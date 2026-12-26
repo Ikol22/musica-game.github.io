@@ -51,7 +51,6 @@ https://open.spotify.com/intl-de/track/32kmXl5F8I3XDVKNfwwM4J
 https://open.spotify.com/intl-de/track/1tJkic0TURTCXw3rBhYgWu
 https://open.spotify.com/intl-de/track/13lZDbwonGhOflQLQIfdtZ
 https://open.spotify.com/intl-de/track/1TBIHWmr1r34J2s0eSfA7U
-https://open.spotify.com/intl-de/track/47VRtROAdociHgtuVZNoBL
 https://open.spotify.com/intl-de/track/4kSKacywUJHdhyst4PL6pl
 https://open.spotify.com/intl-de/track/4EJPFBPoRdsyXhiCtHBsVN
 https://open.spotify.com/intl-de/track/5qVF2rEf75oPrZHhmZmDKk
@@ -70,4 +69,3 @@ https://open.spotify.com/intl-de/track/70HxNVlYQ0Hi6XqBtPLw80
 https://open.spotify.com/intl-de/track/2PTzfXh5Ut3hjRrWGyafz6
 https://open.spotify.com/intl-de/track/0uKrhHBDUQ4w5fv4qwOubP
 https://open.spotify.com/intl-de/track/5jKknZdlp7YM3LrPfKoErN
-https://open.spotify.com/intl-de/track/5dPSCeB8Ly3RxNLme5bomi
